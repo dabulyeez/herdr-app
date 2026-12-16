@@ -2,10 +2,10 @@
 # Step 1. Creates an "Agents" space with five tabs. Agent prompts live in ../3-agents/.
 # Run on the machine where the Herdr app is open. Nothing here sends or files anything.
 set -euo pipefail
-mkdir -p "$HOME/agent-board" "$HOME/.config/herdr-app/mods" "$HOME/.config/herdr-app/backgrounds"
+mkdir -p "$HOME/agent-board" "$HOME/.config/herdr-app/mods" "$HOME/.config/herdr-app/backgrounds" "$HOME/.config/herdr-app/layouts"
 cp -r "$(dirname "$0")/../2-layout/mods/crew" "$HOME/.config/herdr-app/mods/"
 cp "$(dirname "$0")/../2-layout/backgrounds/philly-map.png" "$HOME/.config/herdr-app/backgrounds/"
-cp "$(dirname "$0")/../2-layout/agents5.json" "$HOME/.config/herdr-app/layouts/"
+cp "$(dirname "$0")/../2-layout/agents5.json" "$(dirname "$0")/../2-layout/agents5.svg" "$HOME/.config/herdr-app/layouts/"
 HERE="$(cd "$(dirname "$0")" && pwd)"
 AGENTS="$HERE/../3-agents"
 RULES="$(cat "$AGENTS/shared-rules.md")"
